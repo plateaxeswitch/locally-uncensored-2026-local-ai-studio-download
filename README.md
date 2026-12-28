@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-3.1.9-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -23,37 +25,36 @@ Hardware matters. Chat runs on 8 GB of RAM with no GPU at all using a 3B model, 
 
 ## Screenshots
 
-![Locally Uncensored chat tab with the prompt draw me a blue morpho butterfly on a leaf and the answer showing a blue butterfly image generated locally, with the model picker and context counter in the header](screenshots/lu_chat_butterfly.jpg)
+![Locally Uncensored chat tab with the prompt draw me a blue morpho butterfly on a leaf and the answer showing a blue butterfly image generated locally, with the model picker and context counter in the header](screenshots/locally-uncensored-2026-1.jpg)
 
-![Locally Uncensored coding agent reviewing src/api/session.ts in a project folder, reading the file and pointing at the isExpired() token comparison bug before applying a diff](screenshots/lu_coding_review.jpg)
+![Locally Uncensored coding agent reviewing src/api/session.ts in a project folder, reading the file and pointing at the isExpired() token comparison bug before applying a diff](screenshots/locally-uncensored-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Chat with a model menu that includes abliterated builds:** Llama 3.1 8B Abliterated, Qwen3-VL 8B Abliterated, Gemma 4 12B Heretic, Qwen 3.8 27B Uncensored and mainstream models share one picker. Thinking is shown as it streams, an effort control appears on models that support it, and a token and context counter stays in the header.
-
 - **Images and video through a managed ComfyUI:** The app installs, starts, repairs and updates ComfyUI itself, so there is no graph to wire. Lanes include text to image, edit, masked inpainting, background removal, video, image to video, clip extension, motion control, talking character and music, with a live LoRA picker and strength sliders.
-
 - **Character Studio:** Trains a character LoRA on your own graphics card, stores it in the local LoRA folder and lets you drop the character into the Create lanes. Two or three characters can share one picture since 3.1.5.
-
 - **A coding agent that shows the diff first:** Builds a map of the repository, edits only the lines you asked for, previews every hunk and applies a change only after you accept it. It runs tests and reads the failures, keeps typed git tools, and reads per project rules from a .lurules file. Ask, Plan and Bypass modes are per conversation.
-
 - **Agent mode with tools and MCP:** Web search and page fetch, file reads and writes, a shell, code execution, screenshots, image and video generation, plus MCP servers you add. Long jobs run as background agents with a panel that shows what is running. Every tool call passes a permission gate, and a read only run stays read only.
-
 - **Documents, memory, personas and imports:** Chat with your own documents through a local index, upload an image and ask about it, keep memory across conversations, switch personas, and import threads from a ChatGPT, Claude or Gemini export. Long chats fold older turns into a summary instead of hitting the context ceiling.
-
 - **Voice and dictation (Beta):** Speech recognition, the voice and the turn taking all run locally in English, with fifteen voices. Speak to interrupt an answer, and the model can use the agent tools under the same permission rules. Parakeet joins Whisper for dictation.
-
 - **Computer control (Beta):** A model looks at the screen and drives the mouse and keyboard in apps you approve. It is off until switched on, asks in each new chat and before every action unless the session is made autonomous, and never touches terminals or password fields. Moving the mouse pauses it.
-
 - **Remote access and a local OpenAI compatible API:** Reach the full app from a phone on the LAN or through a Cloudflare tunnel, paired with a QR code and a passcode. Settings, Local API exposes every running local model on port 8129 behind a token for other tools, and the Remote tab listens on port 11435.
-
 - **Compare and benchmark:** Two models answer side by side, and a benchmark scores models on your own hardware for speed, cost and correctness. The same window also holds the model manager, plugins and settings.
 
-## How it works
+## What's new in 3.1.9
+
+- **Chat with a model menu that includes abliterated builds**
+- **Images and video through a managed ComfyUI**
+- **Character Studio**
+- **A coding agent that shows the diff first**
+
+## How to install
 
 1. Download Locally.Uncensored_3.1.9_x64-setup.exe from the releases page and run it. SmartScreen warns about an unsigned installer because the certificate is still pending, so click More info, then Run anyway. An MSI is available for managed installs.
 2. On first launch the wizard looks for a local engine already on the machine. If it finds none it installs the LU Engine with one click, and does the same for ComfyUI so the image and video lanes work later.
@@ -150,6 +151,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: locally uncensored 2026 · locally uncensored 2026 free download · locally uncensored 2026 full version · locally uncensored 2026 offline installer · locally uncensored 2026 windows 11 · locally uncensored 2026 windows 10 · locally uncensored 2026 setup · locally uncensored 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
