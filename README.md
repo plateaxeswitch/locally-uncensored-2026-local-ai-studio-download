@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_locally-uncensored-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Locally Uncensored is a Tauri desktop app that bundles four things people normally stitch together by hand: a chat client, an image and video generator driven by an automatically managed ComfyUI, a coding agent that shows diffs before it writes, and a general agent with tools and MCP servers. Everything runs on the local machine. The repository at github.com/PurpleDoubleD/locally-uncensored had 10,582 stars and 1,356 forks on 28 December 2026, with the first commit on 24 March 2026 and a push the same day, so it is a young project that moves daily. The current release is v3.1.9, published on 23 December 2026 under AGPL-3.0, with a 29.6 MB NSIS installer (Locally.Uncensored_3.1.9_x64-setup.exe), an MSI, Linux AppImage, .deb and .rpm, an Android APK, and a notarized macOS beta for Apple Silicon.
@@ -31,7 +31,7 @@ Hardware matters. Chat runs on 8 GB of RAM with no GPU at all using a 3B model, 
 ![Locally Uncensored coding agent reviewing src/api/session.ts in a project folder, reading the file and pointing at the isExpired() token comparison bug before applying a diff](screenshots/locally-uncensored-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_locally-uncensored-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -158,7 +158,7 @@ Use the download button on this page — it opens the Locally Uncensored 2026 3.
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_locally-uncensored-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
