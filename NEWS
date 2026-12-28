@@ -1,5 +1,5 @@
-Changes in this build
+== 3.1.9 (2026-11-18) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- improved playlist parsing
+- refreshed installer manifest
+- reduced startup time

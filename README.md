@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Locally Uncensored 2026 logo" width="96"></p>
 <h1 align="center">Locally Uncensored 2026</h1>
 <p align="center">One desktop app for local AI: chat with models that answer without refusals, generate images and video through a managed ComfyUI, and run a coding agent on your own GPU</p>
+<p align="center"><b>Locally Uncensored 2026 3.1.9 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -143,6 +144,14 @@ A small Create update published 23 December 2026: every LU Cloud model the websi
 Remote access is off until you enable it in Settings, Voice & Remote. It pairs a phone with a QR code and a six digit passcode, goes straight over the LAN or through a Cloudflare tunnel, and lists connected devices. Over the internet the traffic is encrypted to Cloudflare but not end to end.
 
 </details>
+
+<details>
+<summary>Where can I download Locally Uncensored 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Locally Uncensored 2026 3.1.9 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: locally uncensored 2026 free download, locally uncensored 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
