@@ -36,7 +36,6 @@ Hardware matters. Chat runs on 8 GB of RAM with no GPU at all using a 3B model, 
 
 ## Features
 
-
 - **Chat with a model menu that includes abliterated builds:** Llama 3.1 8B Abliterated, Qwen3-VL 8B Abliterated, Gemma 4 12B Heretic, Qwen 3.8 27B Uncensored and mainstream models share one picker. Thinking is shown as it streams, an effort control appears on models that support it, and a token and context counter stays in the header.
 - **Images and video through a managed ComfyUI:** The app installs, starts, repairs and updates ComfyUI itself, so there is no graph to wire. Lanes include text to image, edit, masked inpainting, background removal, video, image to video, clip extension, motion control, talking character and music, with a live LoRA picker and strength sliders.
 - **Character Studio:** Trains a character LoRA on your own graphics card, stores it in the local LoRA folder and lets you drop the character into the Create lanes. Two or three characters can share one picture since 3.1.5.
@@ -152,7 +151,6 @@ Use the download button on this page — it opens the Locally Uncensored 2026 3.
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -160,9 +158,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_locally-uncensored-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: locally uncensored 2026 · locally uncensored 2026 free download · locally uncensored 2026 full version · locally uncensored 2026 offline installer · locally uncensored 2026 windows 11 · locally uncensored 2026 windows 10 · locally uncensored 2026 setup · locally uncensored 2026 x64*
 
 ## Credits
 
