@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locally Uncensored 2026 FAQ</title>
+<meta name="description" content="Frequently asked questions about Locally Uncensored 2026 3.1.9.">
+<link rel="canonical" href="https://plateaxeswitch.github.io/locally-uncensored-2026-local-ai-studio-download/faq.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>Locally Guide</strong></a><a href="https://github.com/plateaxeswitch/locally-uncensored-2026-local-ai-studio-download">View on GitHub</a></nav>
+<main>
+<h1>Locally Uncensored 2026 FAQ</h1>
+<p class="lead">Answers to the most common questions about Locally Uncensored 2026 3.1.9 on Windows.</p>
+<h2>Is Locally Uncensored free?</h2>
+<p>Yes. It is open source under AGPL-3.0 with no account and no usage limits in local mode. LU Cloud is an optional paid service for models that do not fit on a desktop card, and the Cloud switch ships off. This page only documents the Windows build and does not host the official files.</p><h2>What does uncensored mean here?</h2>
+<p>The app offers abliterated and uncensored model builds, where the trained refusal behavior is removed from the weights rather than bypassed with a prompt. Those models sit next to mainstream ones in the same picker. Nothing about the app itself bypasses permissions on the machine.</p><h2>Will it run without a graphics card?</h2>
+<p>Chat will: a 3B model runs on 8 GB of system RAM with the processor doing the work. Images and video need a GPU with 6 to 8 GB of VRAM for the entry lanes, and the Wan and Hunyuan video models want 12 GB or more. The model manager marks what fits the machine before you download.</p><h2>Does it work with my existing Ollama or LM Studio?</h2>
+<p>Yes. The wizard detects twelve local engines and lists them instead of installing a second one, and the model manager can link models those tools already store without copying the files. An Ollama model that runs partly on the processor is labeled as such.</p><h2>Why does Windows show a blue warning on the installer?</h2>
+<p>The NSIS installer does not carry a code signing certificate yet, so SmartScreen does not know it. Click More info, then Run anyway. The build comes from GitHub Actions on the public master branch, the update channel is signed against a public minisign key, and SECURITY.md documents how to verify the file before running it. SignPath Foundation has accepted the project for free code signing.</p><h2>Does the app send data anywhere?</h2>
+<p>In local mode there is no analytics kit and no crash reporting. The app checks GitHub Releases for updates shortly after start and at most every six hours, and counts each press of the Cloud switch with the platform and app version but no identifier. While signed in to LU Cloud it checks the account every five minutes. Settings, General, Privacy lists all of it.</p><h2>What changed in 3.1.9?</h2>
+<p>A small Create update published 23 December 2026: every LU Cloud model the website lists now appears in the pickers, Video and Animate Image keep the model you picked, and the Create tab panel sits over the middle of the prompt window. 3.1.8 brought the agent working on the whole computer, the Windows freeze fix after setup, HEIC photo support, a Beta Windows agent sandbox and Ctrl+, for settings.</p><h2>Can I use it from another device?</h2>
+<p>Remote access is off until you enable it in Settings, Voice &amp; Remote. It pairs a phone with a QR code and a six digit passcode, goes straight over the LAN or through a Cloudflare tunnel, and lists connected devices. Over the internet the traffic is encrypted to Cloudflare but not end to end.</p>
+<p>Still stuck? See <a href="troubleshooting.html">troubleshooting</a> or the <a href="https://github.com/plateaxeswitch/locally-uncensored-2026-local-ai-studio-download">repository</a>.</p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/plateaxeswitch/locally-uncensored-2026-local-ai-studio-download">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
