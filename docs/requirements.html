@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System requirements for Locally Uncensored 2026</title>
+<meta name="description" content="Supported Windows versions, CPU, memory and disk space for Locally Uncensored 2026 3.1.9.">
+<link rel="canonical" href="https://plateaxeswitch.github.io/locally-uncensored-2026-local-ai-studio-download/requirements.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>Locally Guide</strong></a><a href="https://github.com/plateaxeswitch/locally-uncensored-2026-local-ai-studio-download">View on GitHub</a></nav>
+<main>
+<h1>System requirements for Locally Uncensored 2026</h1>
+<p class="lead">Supported and recommended configurations for Locally Uncensored 2026 on Windows.</p>
+<table><thead><tr><th>Component</th><th>Supported</th><th>Preferred</th></tr></thead><tbody><tr><td>Operating System</td><td>Windows 10 or Windows 11, 64-bit. The NSIS setup.exe is the recommended build; an MSI is published alongside it</td><td>Windows 11 x64 with current GPU drivers</td></tr><tr><td>Processor</td><td>Any x64 CPU. Chat can run a 3B model on the processor when no usable GPU is present</td><td>A recent x64 CPU with AVX2</td></tr><tr><td>Memory (RAM)</td><td>8 GB for chat with a small model</td><td>16 GB or more for larger models and image work</td></tr><tr><td>Graphics (VRAM)</td><td>Chat: no GPU needed for a 3B model, 6 GB VRAM for an 8B model. Images and video: 6 to 8 GB VRAM, 12 GB or more for Wan and Hunyuan video models</td><td>NVIDIA card with 12 GB VRAM or more. AMD works for chat everywhere and for images on RX 7000 and RX 9000 under Windows since 3.0.8</td></tr><tr><td>Disk Space</td><td>The installer is 29.6 MB. Models are the real cost: an 8B text model is about 5 GB, Qwen 3.8 27B Uncensored is 18 GB, and SDXL image models start around 6 GB</td><td>An SSD with 100 GB free for a few text and image models</td></tr><tr><td>Runtime</td><td>The first launch wizard installs the LU Engine and ComfyUI when nothing suitable is found. Existing Ollama, LM Studio, Jan, GPT4All, KoboldCpp, llama.cpp, vLLM, LocalAI, text-generation-webui, TabbyAPI, Aphrodite or SGLang setups are detected and reused</td><td>LU Engine installed by the wizard, or an Ollama or LM Studio instance already running</td></tr><tr><td>Network</td><td>Needed once to download models and to check GitHub Releases for updates. Local mode works offline afterwards</td><td>A steady connection for the first model download</td></tr></tbody></table>
+<h2>Notes</h2>
+<ul>
+<li>Install on a 64-bit (x64) edition of Windows 10 or Windows 11.</li><li>Keep at least a few GB of free disk space for installation and working files.</li><li>Reboot after installing system-wide components if the installer asks for it.</li>
+</ul>
+<p>Back to <a href="install.html">installation guide</a> · <a href="index.html">all guides</a></p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/plateaxeswitch/locally-uncensored-2026-local-ai-studio-download">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
